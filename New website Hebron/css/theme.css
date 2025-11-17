@@ -1,0 +1,42 @@
+/* -------------------------------
+   Default Dark Theme
+---------------------------------*/
+:root {
+  --primary-color: #00bfff; /* Main accent color */
+  --background-color: #121212;
+  --text-color: #ffffff;
+}
+
+/* Apply theme colors */
+body {
+  background-color: var(--background-color);
+  color: var(--text-color);
+}
+
+a {
+  color: var(--primary-color);
+}
+
+button {
+  background-color: var(--primary-color);
+  color: var(--text-color);
+}
+
+/* -------------------------------
+   Light Theme (Optional)
+---------------------------------*/
+body.light-theme {
+  --primary-color: #0077cc;
+  --background-color: #f4f4f4;
+  --text-color: #121212;
+}
+
+/* Buttons and links adapt automatically */
+body.light-theme a {
+  color: var(--primary-color);
+}
+
+body.light-theme button {
+  background-color: var(--primary-color);
+  color: var(--text-color);
+}

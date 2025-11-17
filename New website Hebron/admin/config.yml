@@ -1,0 +1,35 @@
+backend:
+  name: git-gateway
+  branch: main # or your default branch
+
+media_folder: "assets/img" # Folder for images uploaded via CMS
+public_folder: "/assets/img"
+
+collections:
+  - name: "services"
+    label: "Services"
+    folder: "admin/data"
+    create: true
+    slug: "{{slug}}"
+    fields:
+      - { label: "Title", name: "title", widget: "string" }
+      - { label: "Description", name: "description", widget: "text" }
+
+  - name: "portfolio"
+    label: "Portfolio"
+    folder: "admin/data"
+    create: true
+    slug: "{{slug}}"
+    fields:
+      - { label: "Title", name: "title", widget: "string" }
+      - { label: "Description", name: "description", widget: "text" }
+      - { label: "Image", name: "image", widget: "image" }
+
+  - name: "testimonials"
+    label: "Testimonials"
+    folder: "admin/data"
+    create: true
+    slug: "{{slug}}"
+    fields:
+      - { label: "Author", name: "author", widget: "string" }
+      - { label: "Message", name: "message", widget: "text" }
